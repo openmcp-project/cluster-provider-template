@@ -5,8 +5,8 @@ go 1.27.3
 require (
 	github.com/openmcp-project/controller-utils v0.35.0
 	github.com/openmcp-project/opencontrolplane-runtime v1.4.2
-	github.com/openmcp-project/openmcp-operator/api v1.4.6
-	github.com/openmcp-project/openmcp-operator/lib v1.4.6
+	github.com/openmcp-project/openmcp-operator/api v1.5.0
+	github.com/openmcp-project/openmcp-operator/lib v1.5.0
 	github.com/openmcp-project/openmcp-testing v1.5.0
 	github.com/spf13/cobra v1.10.2
 	k8s.io/api v0.37.3
@@ -118,7 +118,7 @@ require (
 	k8s.io/component-base v0.37.3 // indirect
 	k8s.io/kube-openapi v0.0.0-20260821135717-be32def86098 // indirect
 	k8s.io/streaming v0.37.3 // indirect
-	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab // indirect
+	k8s.io/utils v0.0.0-20261203222508-229abab9d2c4 // indirect
 	ocm.software/open-component-model/bindings/go v0.26.0 // indirect
 	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.36.0 // indirect
 	sigs.k8s.io/json v0.0.0-20260909141634-11ed52e25bc5 // indirect
